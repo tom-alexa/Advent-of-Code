@@ -1,0 +1,5 @@
+# [Advent of Code 2025](https://adventofcode.com/2025)
+
+## Days
+
+- [Day 01](https://adventofcode.com/2025/day/1) - **2⭐**  - *1.5 hod*
