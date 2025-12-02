@@ -3,3 +3,4 @@
 ## Days
 
 - [Day 01](https://adventofcode.com/2025/day/1) - **2⭐**  - *1.5 hod*
+- [Day 02](https://adventofcode.com/2025/day/2) - **2⭐**  - *1 hod*
