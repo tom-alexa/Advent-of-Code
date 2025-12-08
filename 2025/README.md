@@ -9,3 +9,4 @@
 - [Day 05](https://adventofcode.com/2025/day/5) - **2⭐**  - *1 hod*
 - [Day 06](https://adventofcode.com/2025/day/6) - **2⭐**  - *1 hod 30 min*
 - [Day 07](https://adventofcode.com/2025/day/7) - **2⭐**  - *45 min*
+- [Day 08](https://adventofcode.com/2025/day/8) - **2⭐**  - *2 hod 15 min*
