@@ -3,15 +3,16 @@
 ## Totals
 
 - Stars: **12**/50★ *(24%)*
-- Time: *6 h*
+- Time: *6 h 45 min*
 
 ## Days
 
-- [Day 01](https://adventofcode.com/2024/day/1) - **2★**  - *15 min*
-- [Day 02](https://adventofcode.com/2024/day/2) - **2★**  - *1 h 45 min*
-- [Day 03](https://adventofcode.com/2024/day/3) - **2★**  - *30 min*
-- [Day 04](https://adventofcode.com/2024/day/4) - **2★**  - *30 min*
-- [Day 05](https://adventofcode.com/2024/day/5) - **2★**  - *1 h 15 min*
-- [Day 06](https://adventofcode.com/2024/day/6) - **2★**  - *1 h 45 min*
+- [Day 01](https://adventofcode.com/2024/day/1) - **2★**  - *15 min* ([go](./go/01-day/]))
+- [Day 02](https://adventofcode.com/2024/day/2) - **2★**  - *1 h 45 min* ([go](./go/02-day/]))
+- [Day 03](https://adventofcode.com/2024/day/3) - **2★**  - *30 min* ([go](./go/03-day/]))
+- [Day 04](https://adventofcode.com/2024/day/4) - **2★**  - *30 min* ([go](./go/04-day/]))
+- [Day 05](https://adventofcode.com/2024/day/5) - **2★**  - *1 h 15 min* ([go](./go/05-day/]))
+- [Day 06](https://adventofcode.com/2024/day/6) - **2★**  - *1 h 45 min* ([go](./go/06-day/]))
+- [Day 07](https://adventofcode.com/2024/day/7) - **2★**  - *45 min* ([go](./go/07-day/]))
 
 ![](./calendar-2024.png)

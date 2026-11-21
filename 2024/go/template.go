@@ -21,7 +21,7 @@ func parse() (input []int) { // TODO: Change output values
 	if err != nil {
 		panic(err)
 	}
-	in := string(raw)
+	in := strings.TrimSpace(string(raw))
 	for line := range strings.SplitSeq(in, "\n") {
 		fmt.Print(line)
 	}
