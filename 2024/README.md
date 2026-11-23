@@ -2,8 +2,8 @@
 
 ## Totals
 
-- Stars: **18**/50★ *(36%)*
-- Time: *9 h 30 min*
+- Stars: **20**/50★ *(40%)*
+- Time: *10 h 30 min*
 
 ## Days
 
@@ -16,5 +16,6 @@
 - [Day 07](https://adventofcode.com/2024/day/7) - **2★**  - *45 min* ([go](./go/07-day/))
 - [Day 08](https://adventofcode.com/2024/day/8) - **2★**  - *1 h* ([go](./go/08-day/))
 - [Day 09](https://adventofcode.com/2024/day/9) - **2★**  - *1 h 45 min* ([go](./go/09-day/))
+- [Day 10](https://adventofcode.com/2024/day/10) - **2★**  - *1 h* ([go](./go/10-day/))
 
 ![](./calendar-2024.png)
