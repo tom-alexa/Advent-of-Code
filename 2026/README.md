@@ -1,10 +1,15 @@
-# [Advent of Code 2026](https://adventofcode.com/2026)
+# 🎄 [Advent of Code 2026](https://adventofcode.com/2026)
 
-## Totals
+## 📊 Progress
 
-- Stars: **2**/24★ *(8%)*
-- Time: *15 min*
+| Stars | Solve Time |:| [`Go`](./go/) | [`Python`](./python/) |
+|:-:|:-:|:-:|:-:|:-:|
+| **2**/24 *(8%)* | **15 min** |:| **5 ms** | **40 ms** |
 
-## Days
+---
 
-- [Day 01](https://adventofcode.com/2026/day/1) - **2★** - *15 min* ([go](./go/01-day/))
+## 📅 Daily Solutions
+
+| Day | Stars | Solve Time |:| [`Go`](./go/) | [`Python`](./python/) |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| [01](https://adventofcode.com/2026/day/1) | ⭐⭐ | 15 min | : | [5 ms](./go/01-day/) | [40 ms](./python/01-day/) |
