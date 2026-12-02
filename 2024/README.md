@@ -1,11 +1,11 @@
-# [Advent of Code 2024](https://adventofcode.com/2024)
+# 🎄 [Advent of Code 2024](https://adventofcode.com/2024)
 
-## Totals
+## 📊 Progress
 
-- Stars: **38**/50★ *(76%)*
-- Time: *23 h 45 min*
+- Stars: **42**/50★ *(84%)*
+- Time: *28 h 15 min*
 
-## Days
+## 📅 Daily Solutions
 
 - [Day 01](https://adventofcode.com/2024/day/1) - **2★**  - *15 min* ([go](./go/01-day/))
 - [Day 02](https://adventofcode.com/2024/day/2) - **2★**  - *1 h 45 min* ([go](./go/02-day/))
@@ -26,5 +26,7 @@
 - [Day 18](https://adventofcode.com/2024/day/18) - **2★**  - *30 min* ([go](./go/18-day/))
 - [Day 19](https://adventofcode.com/2024/day/19) - **2★**  - *30 min* ([go](./go/19-day/))
 - [Day 20](https://adventofcode.com/2024/day/20) - **2★**  - *2 h* ([go](./go/20-day/))
+- [Day 21](https://adventofcode.com/2024/day/21) - **2★**  - *3 h* ([go](./go/21-day/))
+- [Day 22](https://adventofcode.com/2024/day/22) - **2★**  - *1 h 30 min* ([go](./go/22-day/))
 
-![](./calendar-2024.png)
+![calendar 2024](./calendar-2024.png)
