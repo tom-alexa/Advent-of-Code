@@ -6,6 +6,7 @@ import (
 	"sort"
 	"strconv"
 	"strings"
+	"time"
 )
 
 type Array [][2]int
@@ -15,14 +16,20 @@ func (a *Array) Less(i, j int) bool { return (*a)[i][0] <= (*a)[j][0] }
 func (a *Array) Swap(i, j int)      { (*a)[i], (*a)[j] = (*a)[j], (*a)[i] }
 
 func main() {
+	start := time.Now()
+
 	ids := parse()
 
 	counter := makeCounter(ids)
 	solution1 := part1(counter)
 	solution2 := part2(counter)
 
+	elapsed := time.Since(start)
+
 	fmt.Printf("Part 1: %d\n", solution1)
 	fmt.Printf("Part 2: %d\n", solution2)
+
+	fmt.Printf("\nTime: %d ms\n", elapsed.Milliseconds())
 }
 
 func parse() (ids []int) {
