@@ -1,15 +1,22 @@
 from collections import Counter
+from time import perf_counter
 
 
 def main():
+    start = perf_counter()
+
     ids = parse()
 
     counter = Counter(ids).most_common()
     solution1 = part1(counter)
     solution2 = part2(counter)
 
+    t = perf_counter() - start
+
     print(f"Part 1: {solution1}")
     print(f"Part 2: {solution2}")
+
+    print(f"\nTime: {t*1000:.3f} ms")
 
 
 def parse() -> list[int]:
