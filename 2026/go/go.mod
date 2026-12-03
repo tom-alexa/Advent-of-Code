@@ -1,3 +1,3 @@
-module advent-of-code-2026
+module advent-of-code/2026
 
 go 1.27.4
