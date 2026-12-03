@@ -2,8 +2,8 @@
 
 ## 📊 Progress
 
-- Stars: **42**/50★ *(84%)*
-- Time: *28 h 15 min*
+- Stars: **44**/50★ *(88%)*
+- Time: *29 h 45 min*
 
 ## 📅 Daily Solutions
 
@@ -28,5 +28,6 @@
 - [Day 20](https://adventofcode.com/2024/day/20) - **2★**  - *2 h* ([go](./go/20-day/))
 - [Day 21](https://adventofcode.com/2024/day/21) - **2★**  - *3 h* ([go](./go/21-day/))
 - [Day 22](https://adventofcode.com/2024/day/22) - **2★**  - *1 h 30 min* ([go](./go/22-day/))
+- [Day 23](https://adventofcode.com/2024/day/23) - **2★**  - *1 h 30 min* ([go](./go/22-day/))
 
 ![calendar 2024](./calendar-2024.png)

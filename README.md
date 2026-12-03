@@ -1,12 +1,18 @@
-# [Advent of Code](https://adventofcode.com)
+# 🎄 [Advent of Code](https://adventofcode.com)
 
-## Totals
+## 📊 Progress
 
-- Stars: **56**/98★ *(57%)*
-- Time: *38 h*
+| Stars | Total Solve Time | &nbsp; | `Go` | `Python` |
+|:-:|:-:|:-:|:-:|:-:|
+| **60**/98★ *(61%)* | **39 h 15 min** | &nbsp;| **33 ms** | **861 ms** |
 
-## Years
+---
 
-- [2026](./2026/) - **2**/24★ (*8%*), *15 min*
-- [2025](./2025/) - **24**/24★ (*100%*), *19 h*
-- [2024](./2024/) - **30**/50★ (*60%*), *18 h 45 min*
+## 📅 Years
+
+| Year | Stars | Solve Time | &nbsp; | `Go` | `Python` |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| [2026](https://adventofcode.com/2026) | **6**/24★ *(25%)* | 1 h 30 min | &nbsp; | 33 ms | 861 ms |
+| [2025](https://adventofcode.com/2025) | **24**/24★ *(100%)* | 19 h | &nbsp; | - | - |
+| [2024](https://adventofcode.com/2024) | **30**/50★ *(60%)* | 18 h 45 min | &nbsp; | - | - |
+
