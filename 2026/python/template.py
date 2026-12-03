@@ -1,7 +1,7 @@
 from time import perf_counter
 
 
-def main():
+def main() -> None:
     start = perf_counter()
 
     inp = parse()  # TODO: Change number of variables
