@@ -36,37 +36,26 @@ def part2(barcodes: list[str]) -> int:
 
 
 def fewest_instructions(barcode: str) -> int:
-    validation = [False] + [True] * len(barcode)
-    for i in range(len(barcode)):
-        for j in range(len(validation)):
-            if not validation[j]:
-                continue
-            if not validate(i, j, barcode):
-                validation[j] = False
-    return smallest_true(validation)
+    for diff in range(1, len(barcode) + 1):
+        valid = True
+        for i in range(diff):
+            if not validate(i, diff, barcode):
+                valid = False
+                break
+        if valid:
+            return diff
+    return -1
 
 
 def validate(index: int, diff: int, barcode: str) -> bool:
-    if barcode[index] != "?":
-        return validate_for(barcode[index], index + diff, diff, barcode)
-    for c in ["r", "o", "y", "g", "b", "v"]:
-        if validate_for(c, index + diff, diff, barcode):
-            return True
-    return False
-
-
-def validate_for(c: str, index: int, diff: int, barcode: str) -> bool:
+    color = "?"
     for i in range(index, len(barcode), diff):
-        if barcode[i] != c and barcode[i] != "?":
+        c = barcode[i]
+        if color != "?" and color != c and c != "?":
             return False
+        if color == "?":
+            color = c
     return True
-
-
-def smallest_true(array: list[bool]) -> int:
-    for i in range(len(array)):
-        if array[i]:
-            return i
-    return -1
 
 
 def merge(barcodes: list[str]) -> str:
