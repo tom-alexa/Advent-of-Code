@@ -20,7 +20,7 @@ def main() -> None:
 def parse() -> list[int]:  # TODO: Change output values
     inp = []
     with open("input.txt") as f:
-        for l in f.readlines():
+        for l in f:
             inp.append(int(l.strip()))
     return inp
 
