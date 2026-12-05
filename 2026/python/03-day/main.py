@@ -20,9 +20,9 @@ def main():
 def parse() -> list[list[bool]]:
     grid = []
     with open("input.txt") as f:
-        for l in f.readlines():
+        for l in f:
             row = []
-            for c in l:
+            for c in l.strip():
                 if c == "#":
                     row.append(True)
                 else:

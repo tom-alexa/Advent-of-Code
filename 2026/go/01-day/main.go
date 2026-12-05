@@ -12,7 +12,7 @@ import (
 type Array [][2]int
 
 func (a *Array) Len() int           { return len(*a) }
-func (a *Array) Less(i, j int) bool { return (*a)[i][0] <= (*a)[j][0] }
+func (a *Array) Less(i, j int) bool { return (*a)[i][0] < (*a)[j][0] }
 func (a *Array) Swap(i, j int)      { (*a)[i], (*a)[j] = (*a)[j], (*a)[i] }
 
 func main() {
