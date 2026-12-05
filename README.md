@@ -4,7 +4,7 @@
 
 | Stars | Total Solve Time | &nbsp; | `Go` | `Python` |
 |:-:|:-:|:-:|:-:|:-:|
-| **60**/98★ *(61%)* | **39 h 15 min** | &nbsp;| **33 ms** | **861 ms** |
+| **78**/98★ *(80%)* | **53 h** | &nbsp;| **40 ms** | **912 ms** |
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Year | Stars | Solve Time | &nbsp; | `Go` | `Python` |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| [2026](https://adventofcode.com/2026) | **6**/24★ *(25%)* | 1 h 30 min | &nbsp; | 33 ms | 861 ms |
+| [2026](https://adventofcode.com/2026) | **10**/24★ *(42%)* | 4 h 15 min | &nbsp; | 40 ms | 912 ms |
 | [2025](https://adventofcode.com/2025) | **24**/24★ *(100%)* | 19 h | &nbsp; | - | - |
-| [2024](https://adventofcode.com/2024) | **30**/50★ *(60%)* | 18 h 45 min | &nbsp; | - | - |
+| [2024](https://adventofcode.com/2024) | **44**/50★ *(88%)* | 29 h 45 min | &nbsp; | - | - |
 

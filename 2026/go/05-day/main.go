@@ -11,17 +11,34 @@ import (
 type Set[T comparable] map[T]bool
 
 const (
+	// shift for Button type
+	// must be even, because REPLACE needs two numbers
+	// minimum 8; two numbers, each 10 values -> 4 bits
+	DIGIT = 8
+
 	ADD  = 0 // 00x
 	MUL  = 1 // 10x
 	DIV  = 2 // 20x
 	REP  = 3 // 3yx
 	OCT  = 4 // 400
 	BKSP = 5 // 500
-
-	DIGIT = 8 // must be even, because of REPLACE that needs two numbers
 )
 
 func main() {
+	fmt.Println("-- BFS / BFS --")
+	run(part1BFS, part2BFS)
+	fmt.Println("--------------------")
+	fmt.Println("-- DFS / DFS --")
+	run(part1DFS, part2DFS)
+	fmt.Println("--------------------")
+	fmt.Println("-- DFS / BFS --")
+	run(part1DFS, part2BFS)
+	fmt.Println("--------------------")
+	fmt.Println("-- BFS / DFS --")
+	run(part1DFS, part2BFS)
+}
+
+func run(part1, part2 func([]int) int) {
 	start := time.Now()
 
 	buttons := parse()
@@ -34,7 +51,7 @@ func main() {
 	fmt.Printf("Part 1: %d\n", solution1)
 	fmt.Printf("Part 2: %d\n", solution2)
 
-	fmt.Printf("\nTime: %d ms\n", elapsed.Milliseconds())
+	fmt.Printf("Time: %d ms\n", elapsed.Milliseconds())
 }
 
 func parse() (buttons []int) {
@@ -66,29 +83,6 @@ func parse() (buttons []int) {
 		}
 	}
 	return buttons
-}
-
-func part1(buttons []int) int {
-	nums := obtainNumbers(0, buttons, make(Set[int]), -1, 3)
-	return sum(nums)
-}
-
-func part2(buttons []int) int {
-	nums := obtainNumbers(0, buttons, make(Set[int]), 4, -1)
-	return sum(nums)
-}
-
-func obtainNumbers(n int, buttons []int, obtained Set[int], k int, d int) Set[int] {
-	if d == 0 || (obtained[n] && d < 0) {
-		obtained[n] = true
-		return obtained
-	}
-	obtained[n] = true
-	for _, button := range buttons {
-		m := pushButton(n, button, k)
-		obtained = obtainNumbers(m, buttons, obtained, k, max(-1, d-1))
-	}
-	return obtained
 }
 
 func pushButton(n int, button int, k int) int {
@@ -148,7 +142,7 @@ func repl(n int, x int, y int) int {
 
 func oct(n int, k int) int {
 	nStr := strconv.FormatInt(int64(n), 8)
-	if len(nStr) > k {
+	if k > 0 && len(nStr) > k {
 		return n
 	}
 	n, _ = strconv.Atoi(nStr)
@@ -170,6 +164,14 @@ func pow(n int, e int) int {
 		result *= n
 	}
 	return result
+}
+
+func createSet(obtained Set[[2]int]) Set[int] {
+	numbers := make(Set[int])
+	for pair := range obtained {
+		numbers[pair[0]] = true
+	}
+	return numbers
 }
 
 func sum(nums Set[int]) (total int) {
